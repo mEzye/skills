@@ -57,6 +57,17 @@ An agent that already worked on an area knows its code and the mistakes it was c
 - Keep agents you may need again. Do not close them after one task.
 - Typists are the exception. A small model that gets task after task loses track of the beginning of its context and starts to make mistakes. A typist with a light context can take the next batch. Close it and start a fresh typist when its context is heavy or its work turns odd: invented facts, edits nobody asked for, forgotten rules from its brief. Write what the next typist needs to know into its brief.
 
+## Roles
+
+| Role | File | Does |
+| --- | --- | --- |
+| feature | [roles/feature.md](roles/feature.md) | Features and bug fixes |
+| tester | [roles/tester.md](roles/tester.md) | Tests, by the `test-rules` skill |
+| cleaner | [roles/cleaner.md](roles/cleaner.md) | Cleanup without behavior changes, only when the user asks |
+| collector | [roles/collector.md](roles/collector.md) | Collects and condenses information, changes nothing |
+
+Reviews run through the `pr-review` skill, and project maps through `scan`. A role says what an agent does. The tier says which model does it.
+
 ## Briefs
 
 Every brief has one goal and a result anyone can check, in the form "Do X. Done when Y." When a role in `roles/` fits the task, the brief starts with "Read `<this skill's folder>/roles/<role>.md` and follow it." Do not retell the role in the brief. The brief also gives:
