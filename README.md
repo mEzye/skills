@@ -13,7 +13,6 @@ My skills for AI coding agents such as Claude Code and Codex. Each skill is a fo
 | [scan](global/scan/) | Builds `MAP.md`, a map of a project's screens and code for agents | Any |
 | [telegram-progress](global/telegram-progress/) | Sends agent progress to Telegram and brings your replies back | Codex |
 | [test-rules](global/test-rules/) | Decides which tests to write, run and delete | Any |
-| [unslop](global/unslop/) | Redesigns an interface that looks AI-generated | Codex |
 | [unslop-text](global/unslop-text/) | Removes AI writing patterns from text | Any |
 | [update-readme](global/update-readme/) | Writes a README for the people who use a project. The instructions are in Ukrainian | Any |
 | [windows-control](global/windows-control/) | Controls Windows desktop apps through the Cua Driver MCP server | Claude Code |
@@ -34,8 +33,9 @@ Skills in `global/` work in any project. Skills in `project/` belong in a specif
 - `chrome-devtools` needs the `chrome-devtools-mcp` server.
 - `windows-control` needs Cua Driver. See its [setup guide](global/windows-control/references/setup.md).
 - `telegram-progress` needs a Telegram notifier MCP server with a reply router. Its `SKILL.md` contains paths from my computer, so change them before you use it.
-- The optional scripts in `unslop` need Node.js and Playwright. Video export also needs ffmpeg.
 
-## Credits
+## Archived
 
-`unslop` is a Codex adaptation of [heydamir/unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, licensed under [CC BY 4.0](global/unslop/LICENSE). Keep the credit in any copy.
+Skills in `archive/` are kept but no longer maintained.
+
+- [unslop](archive/unslop/) redesigns an interface that looks AI-generated. It is a Codex adaptation of [heydamir/unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, licensed under [CC BY 4.0](archive/unslop/LICENSE). Keep the credit in any copy.
