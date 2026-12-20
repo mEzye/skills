@@ -59,7 +59,7 @@ An agent that already worked on an area knows its code and the mistakes it was c
 
 ## Briefs
 
-Every brief has one goal and a result anyone can check, in the form "Do X. Done when Y." It also gives:
+Every brief has one goal and a result anyone can check, in the form "Do X. Done when Y." When a role in `roles/` fits the task, the brief starts with "Read `<this skill's folder>/roles/<role>.md` and follow it." Do not retell the role in the brief. The brief also gives:
 
 - the context the agent needs, as paths and names instead of retold text, with a pointer to `CONSTITUTION.md` and to the part of `MAP.md` that covers the area;
 - the checks to run, and which tests, if any;

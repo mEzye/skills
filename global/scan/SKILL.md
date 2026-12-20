@@ -7,7 +7,7 @@ description: Build or update MAP.md, a map of the project for agents. It describ
 
 The scan writes `MAP.md` in the project root. When the user says "the sidebar on the left", an agent with the map knows what is there and which file to open, without screenshots and without searching the whole project.
 
-Load the `agents-orchestrate` skill first and run the scan through it. It decides how to split the work, which tiers to use and which agents to reuse.
+Load the `agents-orchestrate` skill first and run the scan through it. It decides how to split the work, which tiers to use and which agents to reuse. Every agent that maps a part of the project loads this skill too and follows [Mapping a part](#mapping-a-part).
 
 ## Steps
 
@@ -46,6 +46,28 @@ Load the `agents-orchestrate` skill first and run the scan through it. It decide
 - Database schema: `server/db/schema.ts`
 - Sessions: `server/auth/session.ts`, `validateSession`
 ```
+
+## Mapping a part
+
+This section is for the agent that maps one part: an area of the code or a set of screens. You only read and look. Never change code, data or settings.
+
+Code:
+
+- Start from the entry points of your area, then follow the imports.
+- Record what each main folder, module or file is for and how it connects to the rest.
+- Skip generated files, dependencies and build output.
+
+Screens:
+
+- Run the app as the project describes, or use the running instance the brief names.
+- Open every screen and state in your part: empty, loading, error, open menus and dialogs, narrow width if the app supports it.
+- Take a screenshot of each, look at it, and record what is where and what opens from what.
+- For each visible part, find the code that renders it. Search for the visible text or a nearby class name, then confirm it in the file.
+- Iterate. Open the screen, look, record, then move to the next. Do not describe a screen you have not seen.
+
+Entries follow [What goes in the map](#what-goes-in-the-map). Open each link once before you report it. When you cannot find the code for a visible part, say so in the entry instead of guessing.
+
+Report your entries grouped by screen or area, then one line on what you did not cover and why.
 
 ## Keeping it current
 

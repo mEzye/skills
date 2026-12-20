@@ -9,6 +9,7 @@ My skills for AI coding agents such as Claude Code and Codex, for all kinds of t
 | [agents-orchestrate](global/agents-orchestrate/) | Decides whether to do a task alone or with subagents, picks the model tier and keeps the project's working files | Any |
 | [chrome-devtools](project/chrome-devtools/) | Debugs and automates web pages through the Chrome DevTools MCP server | Any |
 | [game-craft](global/game-craft/) | Guides art direction, HUD, controls and game feel in browser games | Any |
+| [pr-review](global/pr-review/) | Reviews a pull request or branch with finder and verifier agents and reports only confirmed bugs | Any |
 | [scan](global/scan/) | Builds `MAP.md`, a map of a project's screens and code for agents | Any |
 | [telegram-progress](global/telegram-progress/) | Sends agent progress to Telegram and brings your replies back | Codex |
 | [test-rules](global/test-rules/) | Helps decide which tests to write, run and delete | Any |
