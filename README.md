@@ -6,10 +6,10 @@ My skills for AI coding agents such as Claude Code and Codex, for all kinds of t
 
 | Skill | What it does | Agent |
 | --- | --- | --- |
-| [agent-roles](global/agent-roles/) | Gives subagents fixed roles and runs only the tests that cover a change | Claude Code |
+| [agents-orchestrate](global/agents-orchestrate/) | Decides whether to do a task alone or with subagents, picks the model tier and keeps the project's working files | Any |
 | [chrome-devtools](project/chrome-devtools/) | Debugs and automates web pages through the Chrome DevTools MCP server | Any |
 | [game-craft](global/game-craft/) | Guides art direction, HUD, controls and game feel in browser games | Any |
-| [luna-agent](global/luna-agent/) | Hands simple browser and document tasks to one Luna subagent | Codex |
+| [scan](global/scan/) | Builds `MAP.md`, a map of a project's screens and code for agents | Any |
 | [telegram-progress](global/telegram-progress/) | Sends agent progress to Telegram and brings your replies back | Codex |
 | [test-rules](global/test-rules/) | Helps decide which tests to write, run and delete | Any |
 | [unslop](global/unslop/) | Redesigns an interface that looks AI-generated | Codex |
